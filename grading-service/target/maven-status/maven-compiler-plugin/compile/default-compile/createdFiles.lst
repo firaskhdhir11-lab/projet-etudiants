@@ -1,1 +1,6 @@
+org\example\gradingservice\repository\NoteRepository.class
+org\example\gradingservice\service\NoteService.class
+org\example\gradingservice\entity\Note.class
+org\example\gradingservice\client\EtudiantClient.class
+org\example\gradingservice\controller\NoteController.class
 org\example\gradingservice\GradingServiceApplication.class

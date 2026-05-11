@@ -1,1 +1,6 @@
 D:\projet-etudiant\grading-service\src\main\java\org\example\gradingservice\GradingServiceApplication.java
+D:\projet-etudiant\grading-service\src\main\java\org\example\gradingservice\service\NoteService.java
+D:\projet-etudiant\grading-service\src\main\java\org\example\gradingservice\repository\NoteRepository.java
+D:\projet-etudiant\grading-service\src\main\java\org\example\gradingservice\client\EtudiantClient.java
+D:\projet-etudiant\grading-service\src\main\java\org\example\gradingservice\entity\Note.java
+D:\projet-etudiant\grading-service\src\main\java\org\example\gradingservice\controller\NoteController.java
